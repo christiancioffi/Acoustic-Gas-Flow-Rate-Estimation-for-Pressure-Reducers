@@ -1,4 +1,0 @@
-dependencies:
-  espressif/esp-dsp:
-    version: "*"
-  espressif/cjson: "^1.7.0"
